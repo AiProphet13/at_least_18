@@ -1,0 +1,13 @@
+== compare.py (output of 2026-12-26)
+1. false claims given to Lean: 2, all refused
+2. sets that can be finished: 92 with three helpers, 72 with four, all "maybe" (60 of them by the quick way);
+   controls: 20, of them "no": 20
+3.  8 helpers, sets with three helpers left: Lean 297,358, C++ 297,358
+   sets with two left 4,171,588, dropped by rule S1 4,159,462, exact test needed for 351, solutions 0
+ALL EQUAL, 66 s
+
+== compare.py --big (output of 2026-12-26)
+3.  9 helpers, sets with three helpers left: Lean 8,684,434, C++ 8,684,434
+   sets with two left 195,245,118, dropped by rule S1 104,120,779, exact test needed for 16,925, solutions 0
+3. 10 helpers, sets with four helpers left: Lean 8,760,038, C++ 8,760,038
+ALL EQUAL, 47 s
